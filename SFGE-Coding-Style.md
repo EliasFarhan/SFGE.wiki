@@ -1,0 +1,1 @@
+# SFGE Coding Style
